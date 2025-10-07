@@ -1,0 +1,2 @@
+my name is anjali 
+i am doing git initialization
